@@ -1,0 +1,12 @@
+{
+  "name": "puerta-don-neon-conector",
+  "version": "1.0.0",
+  "description": "Conector que lee el LIVE público de TikTok por usuario (sin contraseña) y envía comentarios, regalos, likes y seguidores a la APK La Puerta de Don Neón por WebSocket.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "tiktok-live-connector": "^2.6.0",
+    "ws": "^8.18.0"
+  }
+}
