@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: puerta-don-neon-conector
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: TIKTOK_USERNAME
+        value: jose.miguel.vnz
